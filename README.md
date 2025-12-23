@@ -60,7 +60,8 @@ cd ipam-server
 
 
 
-# 2️⃣ Create & Activate Virtual Environment
+## 2️⃣ Create & Activate Virtual Environment
+
 ```bash
 
 python -m venv venv
@@ -69,7 +70,7 @@ source venv/bin/activate   # Linux / macOS
 
 ```
  
-# 3️⃣ Install Dependencies
+## 3️⃣ Install Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -77,7 +78,7 @@ pip install -r requirements.txt
 ```
 
 
-# 4️⃣ Run Redis (Docker)
+## 4️⃣ Run Redis (Docker)
 ```bash
 docker run -d \
   --name redis-ipam \
@@ -87,7 +88,7 @@ docker run -d \
 
 ```
 
-# ▶️ Run the Application
+## ▶️ Run the Application
 
 ```bash
 uvicorn main:app --reload
@@ -97,7 +98,7 @@ Server will start at: http://127.0.0.1:8000
 
 <br>  
  
-# 📡 API Endpoints
+## 📡 API Endpoints
 
 
 ```bash
